@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "kind": "video",
+      "src": "Showcase.mp4",
+      "title": "Screen stretch in action",
+      "width": 1612,
+      "height": 720
+    }
+  ]
+}

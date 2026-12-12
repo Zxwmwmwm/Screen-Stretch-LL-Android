@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/Zxwmwmwm/Screen-Stretch-LL-Android"
+version = "1.0.19"
+
+[info]
+name = "Screen stretch"
+description = "Stretch the Minecraft Bedrock world view without resizing the HUD on LeviLauncher Android."
+tags = ["visual", "client"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/ScreenStretch.mcmod"]
